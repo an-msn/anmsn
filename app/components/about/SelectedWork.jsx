@@ -9,7 +9,7 @@ import { projects } from "../../../data/projects";
 import { articles } from "../../../data/articles";
 
 const AUTOPLAY_MS = 4500;
-const INDEX_PATH = "/index";
+const INDEX_PATH = "/shelf";
 const VIDEO_EXT = /\.(mp4|webm|ogg|mov)(\?.*)?$/i;
 const GIF_EXT = /\.gif(\?.*)?$/i;
 

@@ -12,8 +12,8 @@ import { VscLibrary } from "react-icons/vsc";
 const navItems = [
   { href: "/", section: "home", icon: <BiHomeAlt />, label: "Home" },
   { href: "/#about", section: "about", icon: <TbUserCircle />, label: "About" },
-  { href: "/index", icon: <VscLibrary />, label: "Index" },
-  { href: "/index#contact", icon: <TbMessage2 />, label: "Contact" },
+  { href: "/shelf", icon: <VscLibrary />, label: "Index" },
+  { href: "/shelf#contact", icon: <TbMessage2 />, label: "Contact" },
 ];
 
 const SECTION_IDS = ["home", "about"];

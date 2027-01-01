@@ -13,11 +13,11 @@ export default function StridePage() {
       {/* Top bar */}
       <div className="mx-auto flex w-full max-w-[1120px] items-center justify-between px-6 pt-8 sm:pt-10">
         <Link
-          href="/index"
+          href="/shelf"
           className="inline-flex items-center gap-2 text-[0.95rem] font-medium text-neutral-600 transition-colors duration-200 hover:text-[#4e7dff]"
         >
           <LuArrowLeft aria-hidden="true" className="text-[1rem]" />
-          <span>Back to Index</span>
+          <span>Back to Shelf</span>
         </Link>
 
         <p className="text-[0.9rem] text-neutral-600">03/ Shelf / STRIDE</p>
@@ -105,7 +105,7 @@ export default function StridePage() {
                 View Repo
               </a>
               <Link
-                href="/index"
+                href="/shelf"
                 className="font-medium text-neutral-700 transition-colors duration-200 hover:text-neutral-900"
               >
                 ← Go back

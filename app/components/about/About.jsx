@@ -107,10 +107,10 @@ const About = () => {
             </p>
 
             <Link
-              href="/index#contact"
+              href="/shelf#contact"
               className="inline-block text-[1rem] font-medium text-sky-500 underline underline-offset-4 transition-colors duration-200 hover:text-sky-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
             >
-              Index / Reach out
+              Shelf / Reach out
             </Link>
           </article>
         </div>
