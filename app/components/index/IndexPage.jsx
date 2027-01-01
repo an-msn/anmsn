@@ -8,6 +8,8 @@ import CopyEmail from "./CopyEmail";
 import { projects } from "../../../data/projects";
 import { articles } from "../../../data/articles";
 
+const OLD_PORTFOLIO_URL = "https://anmsn-v1.vercel.app/";
+
 const surfaceCls =
   "border border-solid border-neutral-300/80 bg-white " +
   "shadow-[0_2px_10px_rgba(16,24,40,0.06),0_1px_2px_rgba(16,24,40,0.04)]";
@@ -181,7 +183,7 @@ export default function IndexPage() {
         </section>
 
         {/* 3. Journals and publications */}
-        <section aria-label="Journals and publications" className="mb-24">
+        <section aria-label="Journals and publications" className="mb-8">
           <ul className="flex flex-col gap-7">
             {articles.map((article) => {
               const href =
@@ -237,6 +239,46 @@ export default function IndexPage() {
             })}
           </ul>
         </section>
+
+        {/* Archive: previous portfolio */}
+        <div className="mb-8 flex justify-end">
+          <a
+            href={OLD_PORTFOLIO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex flex-col-reverse items-end gap-2.5 sm:flex-row sm:items-center sm:gap-4"
+          >
+            <span className="text-right text-[0.95rem] italic leading-snug text-neutral-900 transition-colors duration-200 group-hover:text-[#4e7dff]">
+              Archive. old site{" "}
+              <span aria-hidden="true" className="not-italic">
+                ↗
+              </span>
+            </span>
+
+            <div className="relative w-[200px] shrink-0 rounded-[2px] border border-neutral-300/90 bg-white p-1.5 shadow-[0_2px_8px_rgba(16,24,40,0.08)] sm:w-[220px]">
+              {/* left masking tape */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -left-3 -top-1.5 z-10 h-3.5 w-10 -rotate-[32deg] rounded-[1px] border border-neutral-400/50 bg-neutral-300/80 shadow-[0_1px_1px_rgba(0,0,0,0.08)]"
+              />
+              {/* right gray masking tape */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-3 -top-1.5 z-10 h-3.5 w-10 rotate-[32deg] rounded-[1px] border border-neutral-400/50 bg-neutral-300/80 shadow-[0_1px_1px_rgba(0,0,0,0.08)]"
+              />
+
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-100">
+                <Image
+                  src="/assets/old-portfolio.webp"
+                  alt="Screenshot of my previous portfolio"
+                  fill
+                  sizes="220px"
+                  className="object-cover object-top"
+                />
+              </div>
+            </div>
+          </a>
+        </div>
 
         {/* 4. Contact Me */}
         <section
