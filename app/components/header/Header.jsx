@@ -30,14 +30,14 @@ const navbarCls = [
 ].join(" ");
 
 const navItemCls =
-  "nav-item group relative flex h-full flex-col items-center justify-center";
+  "nav-item group relative flex h-full cursor-pointer flex-col items-center justify-center";
 
 const iconLinkCls = [
   "icon-link",
   "flex h-8 w-10 items-center justify-center rounded-xl",
-  "text-[1.3rem] text-[#000000a2] cursor-pointer",
-  "transition-[translate,scale,background-color] duration-[250ms] ease-[ease]",
-  "hover:-translate-y-1 hover:scale-105 hover:bg-transparent hover:text-[#4e7dff]",
+  "text-[1.3rem] text-[#000000a2]",
+  "transition-[translate,scale,background-color,color] duration-[250ms] ease-[ease]",
+  "group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-transparent group-hover:text-[#4e7dff]",
 ].join(" ");
 
 const navLabelCls = [
@@ -46,7 +46,7 @@ const navLabelCls = [
   "text-center text-[0.75rem] font-medium whitespace-nowrap text-[#5555558a]",
   "[text-shadow:0_1px_2px_rgba(255,255,255,0.8)] pointer-events-none",
   "transition-all duration-300 ease-[ease]",
-  "group-hover:translate-y-0 group-hover:opacity-100",
+  "group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100",
 ].join(" ");
 
 const Header = () => {
@@ -86,17 +86,18 @@ const Header = () => {
   return (
     <nav className={navbarCls} aria-label="Main navigation">
       {navItems.map((item) => (
-        <div className={navItemCls} key={item.href}>
-          <Link
-            href={item.href}
-            aria-label={item.label}
-            aria-current={isActive(item) ? "true" : undefined}
-            className={iconLinkCls}
-          >
+        <Link
+          key={item.href}
+          href={item.href}
+          aria-label={item.label}
+          aria-current={isActive(item) ? "true" : undefined}
+          className={navItemCls}
+        >
+          <span aria-hidden="true" className={iconLinkCls}>
             {item.icon}
-          </Link>
+          </span>
           <span className={navLabelCls}>{item.label}</span>
-        </div>
+        </Link>
       ))}
     </nav>
   );

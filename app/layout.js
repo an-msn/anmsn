@@ -28,10 +28,12 @@ const gochiHand = Gochi_Hand({
 
 export const metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+    process.env.NEXT_PUBLIC_SITE_URL || "https://anmsn.vercel.app",
   ),
   title: { default: "anmsn", template: "%s | anmsn" },
-  icons: { icon: "/vite.svg" },
+  description:
+    "Full-stack & applied AI engineer - projects, notes, and experiments.",
+  icons: { icon: "/cat.svg" },
 };
 
 export default function RootLayout({ children }) {

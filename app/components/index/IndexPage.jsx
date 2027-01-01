@@ -246,16 +246,16 @@ export default function IndexPage() {
             href={OLD_PORTFOLIO_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex flex-col-reverse items-end gap-2.5 sm:flex-row sm:items-center sm:gap-4"
+            className="group inline-flex items-center gap-3 sm:gap-4"
           >
-            <span className="text-right text-[0.95rem] italic leading-snug text-neutral-900 transition-colors duration-200 group-hover:text-[#4e7dff]">
+            <span className="text-right text-[0.9rem] italic leading-snug text-neutral-900 transition-colors duration-200 group-hover:text-[#4e7dff] sm:text-[0.95rem]">
               Archive. old site{" "}
               <span aria-hidden="true" className="not-italic">
                 ↗
               </span>
             </span>
 
-            <div className="relative w-[200px] shrink-0 rounded-[2px] border border-neutral-300/90 bg-white p-1.5 shadow-[0_2px_8px_rgba(16,24,40,0.08)] sm:w-[220px]">
+            <div className="relative w-[165px] shrink-0 rounded-[2px] border border-neutral-300/90 bg-white p-1.5 shadow-[0_2px_8px_rgba(16,24,40,0.08)] sm:w-[220px]">
               {/* left masking tape */}
               <span
                 aria-hidden="true"
@@ -272,7 +272,7 @@ export default function IndexPage() {
                   src="/assets/old-portfolio.webp"
                   alt="Screenshot of my previous portfolio"
                   fill
-                  sizes="220px"
+                  sizes="(min-width: 640px) 220px, 165px"
                   className="object-cover object-top"
                 />
               </div>

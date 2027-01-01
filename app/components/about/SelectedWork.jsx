@@ -49,7 +49,7 @@ export default function SelectedWork() {
   return (
     <article
       className={cardCls}
-      aria-label="On the Desk"
+      aria-label="Selected work"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -58,7 +58,7 @@ export default function SelectedWork() {
       }}
     >
       <div className="mb-4 flex items-center justify-between gap-4">
-        <h2 className={labelCls}>Selected work</h2>
+        <h2 className={labelCls}>On the Desk</h2>
 
         {total > 1 && (
           <div
@@ -93,7 +93,10 @@ export default function SelectedWork() {
         )}
       </div>
 
-      <div className="overflow-hidden" aria-live={paused ? "polite" : "off"}>
+      <div
+        className="-mx-1 overflow-hidden"
+        aria-live={paused ? "polite" : "off"}
+      >
         <div
           className="flex transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
           style={{ transform: `translateX(-${index * 100}%)` }}
@@ -116,10 +119,12 @@ export default function SelectedWork() {
               <div
                 key={`${item._source}-${item.slug}`}
                 aria-hidden={!active}
-                className="flex w-full shrink-0 flex-col gap-4 sm:flex-row sm:items-stretch sm:gap-5"
+                className={`flex w-full shrink-0 flex-col gap-3.5 px-1 transition-opacity duration-300 sm:flex-row sm:items-stretch sm:gap-5 ${
+                  active ? "opacity-100" : "pointer-events-none opacity-0"
+                }`}
               >
                 {hasMedia && (
-                  <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:aspect-auto sm:min-h-[132px] sm:w-[195px]">
+                  <div className="relative h-[150px] w-full shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:h-auto sm:min-h-[132px] sm:w-[195px]">
                     {videoSrc ? (
                       <video
                         src={videoSrc}
